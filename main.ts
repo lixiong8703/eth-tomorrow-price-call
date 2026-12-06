@@ -74,8 +74,9 @@
  *   C14 loses to C01 — "a strong bid appears and ETH reclaims the $1,400s
  *     with volume" is a subjective condition, not a concrete price.
  * Criterion 5 (tight, every sentence carries reasoning):
- *   C09 loses to C02 — restates the same levels with a repeat clause, 16
- *     chars longer, no new reasoning;
+ *   C09 loses to C02 — re-grounded in R4 on criterion 2 (was criterion 5):
+ *     restates the same levels; C02 now adds the $3.6B figure, the $1,329.8
+ *     open and the wick characterization. Length no longer favors C02;
  *   C15 loses to C10 — "the tape is heavy" is throat-clearing, same mechanism
  *     in 27 more chars;
  *   C07 vs C03 — R2 verdict REVERSED in R4 (see re-judgment below); it
